@@ -1,0 +1,8 @@
+{
+  "name": "DetectDuplicateSongs",
+  "description": "Given a folder, app will traverse hierarchy of folders and lists all duplicate songs even if their file attributes are not correct, bit rates, volume, bass levels are different.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
